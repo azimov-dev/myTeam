@@ -1,0 +1,119 @@
+.hero {
+  background: url(../images/Contact/contact-bg-left.svg) no-repeat,
+    url(../images/Contact/contact-bg-right.svg) no-repeat;
+  background-position: left top 3rem, right bottom 2px;
+  background-color: var(--primary-midnight-green);
+  padding-top: 3rem;
+  padding-bottom: 13rem;
+}
+
+.hero__container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero__wrapper {
+  width: 100%;
+  max-width: 540px;
+}
+
+.hero__title {
+  font-weight: 700;
+  font-size: var(--h1-small-size);
+  line-height: var(--h3-line-height);
+  color: var(--primary-white);
+  margin-bottom: 1.6rem;
+  margin-top: 1rem;
+}
+
+.hero__wrapper--title {
+  font-family: "Livvic";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  color: var(--main-light-coral);
+  margin-bottom: 3.4rem;
+}
+
+.hero__wrapper--list {
+  display: flex;
+  flex-direction: column;
+  gap: 5.2rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background: url(../images/svg/icon-feature-experience.svg) no-repeat,
+    url(../images/svg/icon-feature-implementation.svg) no-repeat,
+    url(../images/svg/icon-feature-productivity.svg) no-repeat;
+  background-position: left top, left, left bottom;
+}
+
+.hero__wrapper--item {
+  position: relative;
+  padding-left: 9.5rem;
+}
+
+.hero__wrapper--item::before {
+  content: "";
+  position: absolute;
+  background: url(../images/svg/icon-feature-experience.svg);
+}
+
+.hero__wrapper--desc {
+  font-weight: 700;
+  font-size: var(--main-font-size-1);
+  line-height: var(--main-line-height-1);
+  color: var(--primary-white);
+}
+
+.form {
+  width: 100%;
+  max-width: 540px;
+}
+
+.input {
+  font-weight: 600;
+  font-size: var(--main-font-size-2);
+  line-height: var(--main-line-height-2);
+  letter-spacing: -0.11px;
+  color: var(--primary-white);
+  width: 100%;
+  max-width: 540px;
+  padding: 1.6rem;
+  border: 0;
+  background-color: var(--primary-midnight-green);
+  border-bottom: 1px solid var(--primary-white);
+}
+
+.input:not(:last-child) {
+  margin-bottom: 0.8rem;
+}
+
+.input:nth-child(9) {
+  margin-bottom: 6rem;
+}
+
+.contact-btn {
+  display: inline-block;
+  font-weight: 600;
+  font-size: var(--main-font-size-1);
+  line-height: var(--main-line-height-1);
+  color: var(--secondary-deep-green);
+  background: var(--primary-white);
+  border: 2px solid var(--primary-white);
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  color: var(--secondary-deep-green);
+  background: var(--secondary-rapture-blue);
+  border: 2px solid var(--secondary-rapture-blue);
+}
+
+.contact-btn:active {
+  color: var(--secondary-deep-green);
+  background: var(--primary-white);
+  border: 2px solid var(--primary-white);
+  opacity: 0.5;
+}
